@@ -4,17 +4,17 @@
     "url": "https://www.antolab.net",
     "icon": "https://icons.duckduckgo.com/ip3/www.antolab.net.ico",
     "slug": "antolab",
-    "status": "down",
-    "uptime": "99.06%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.72%",
+    "status": "up",
+    "uptime": "99.04%",
+    "uptimeDay": "81.28%",
+    "uptimeWeek": "97.33%",
+    "uptimeMonth": "99.38%",
+    "uptimeYear": "98.67%",
     "time": 1319,
-    "timeDay": 2136,
-    "timeWeek": 1075,
-    "timeMonth": 859,
-    "timeYear": 1442,
+    "timeDay": 1651,
+    "timeWeek": 1031,
+    "timeMonth": 854,
+    "timeYear": 1440,
     "dailyMinutesDown": {
       "2025-12-21": 152,
       "2026-01-21": 21,
@@ -40,7 +40,8 @@
       "2026-07-09": 1440,
       "2026-07-08": 227,
       "2026-07-24": 72,
-      "2026-07-25": 63
+      "2026-07-25": 63,
+      "2026-12-19": 270
     }
   }
 ]
